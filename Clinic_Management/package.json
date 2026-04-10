@@ -1,0 +1,12 @@
+{
+  "name": "ai-clinic-management",
+  "private": true,
+  "description": "AI Clinic Management - run dev from client or backend",
+  "scripts": {
+    "dev": "npm run dev --prefix client",
+    "dev:client": "npm run dev --prefix client",
+    "dev:backend": "npm run dev --prefix backend",
+    "build": "npm run build --prefix client",
+    "install:all": "npm install --prefix backend && npm install --prefix client"
+  }
+}
